@@ -1,0 +1,133 @@
+
+.cart-page {
+  max-width: 1200px;
+  margin: 120px auto 50px;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 700;
+  color: #111;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+}
+
+.cart-row:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cart-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.cart-details h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.cart-details p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.quantity-control button {
+  padding: 6px 12px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.quantity-control button:hover {
+  background-color: #e50914;
+}
+
+.trash-btn {
+  background-color: transparent;
+  border: none;
+  color: #e50914;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.trash-btn:hover {
+  opacity: 0.7;
+}
+
+.cart-summary {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #111;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.checkout-btn {
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #b00710;
+}
+
+.empty-cart {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.shop-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #111;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #e50914;
+}

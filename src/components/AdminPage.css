@@ -1,0 +1,36 @@
+.admin-page {
+  padding: 2rem;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.admin-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #222;
+  color: white;
+}
+
+select {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #888;
+}
